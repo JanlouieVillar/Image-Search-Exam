@@ -53,7 +53,6 @@ function App() {
     fetchImages();
   }, [query, page]);
 
-  // Trigger search: reset page + clear images first
   const handleSearch = (searchTerm) => {
     setQuery(searchTerm.trim());
     setPage(1);
@@ -62,7 +61,6 @@ function App() {
 
   const loadMore = () => setPage((p) => p + 1);
 
-  // Predefined mood categories
   const moods = [
     "Workspace",
     "Minimal",
